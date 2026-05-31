@@ -1,6 +1,7 @@
 import { useState } from "react";
 import BotManager from "./BotManager";
 import BotBuilder from "./BotBuilder";
+import BotBuilder2 from "./BotBuilder2";
 
 function Dashboard(){
 
